@@ -1,4 +1,4 @@
-## Screens
+## `screens/`
 > Contains one file per screen the user navigates to, keeping UI logic self-contained. 
 
 
