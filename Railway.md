@@ -1,4 +1,4 @@
-#### Railway is a cloud hosting platform that lets you deploy applications and databases without managing servers. Think of it like renting a computer on the internet that runs your code 24/7 — you push your code, Railway handles everything else including provisioning, scaling, networking, and SSL certificates.
+#### Railway is a cloud hosting platform that lets you deploy applications and databases without managing servers. Like renting a computer on the internet that runs your code 24/7 — you push your code, Railway handles everything else including provisioning, scaling, networking, and SSL certificates.
 
 For Bones and All, Railway hosts two services:
 - **bones-and-all-backend** — the Node.js/Express REST API server
