@@ -1,4 +1,4 @@
-## Widgets 
+## `widgets/` 
 > Contains reusable UI components used across multiple screens, so they're built once and never duplicated
 
 #### `auth_form.dart`
