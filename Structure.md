@@ -1,4 +1,4 @@
-## Structure
+## Application Structure
 The app is organized into seven folders
 > | Folder | Description |
 > |---------|-------------|
@@ -61,6 +61,68 @@ lib/
 ```
 
 --- 
+
+## Project Structure 
+
+```
+Bones-and-All/
+│
+├── android/                          # Android platform configuration
+│   ├── app/
+│   │   ├── src/main/
+│   │   │   ├── AndroidManifest.xml  # App permissions, FCM metadata, app label
+│   │   │   ├── kotlin/              # Native Android code
+│   │   │   │   └── MainActivity.kt  # Entry activity — extends FlutterFragmentActivity
+│   │   │   └── res/
+│   │   │       └── mipmap-*/        # App icon files at each screen density
+│   │   └── build.gradle.kts         # App-level Gradle config (SDK versions, Firebase)
+│   ├── build.gradle.kts             # Project-level Gradle config (Google Services plugin)
+│   ├── gradle.properties            # Gradle settings (DSL flags, JVM args)
+│   └── settings.gradle.kts          # AGP and Kotlin plugin versions
+│
+├── assets/
+│   └── icon/
+│       └── app_icon3.png            # Source app icon — 
+│
+├── docs/                            # Project diagrams and documentation images
+│   ├── ActivityDiagram.png          # User flow activity diagram
+│   ├── DatabaseSchema.png           # ERD showing all 6 tables and relationships
+│   ├── PrototypeScreens.png         # Early screen wireframes and mockups
+│   └── SystemArchitecture.png       # System architecture diagram
+│
+├── lib/                             # All Dart source code
+│   ├── main.dart                    # App entry point — Firebase init, Provider setup, AuthGate
+│   ├── theme.dart                   # AppColors — centralized color palette (sage green, beige)
+│   ├── config.dart                  # AppConfig — backend URL switching (prod vs local)
+│   │
+│   ├── api/                         # HTTP service classes — one file per backend resource
+│   │
+│   ├── models/                      # Dart data models — convert JSON to typed objects
+│   │
+│   ├── providers/                   # Global state management
+│   │
+│   ├── services/                    # Third-party service integrations
+│   │
+│   ├── utils/                       # Shared utilities
+│   │
+│   ├── screens/                     # One file per screen
+│   │
+│   └── widgets/                     # Reusable UI components
+│
+├── screenshots/                     # App screenshots for README and documentation
+│
+├── test/
+│   └── widget_test.dart             # Placeholder test file
+│
+├── .gitignore                       # Excludes build/, google-services.json, secrets
+├── analysis_options.yaml            # Dart linting and code style rules
+├── LICENSE                          # MIT License
+├── pubspec.yaml                     # Flutter dependencies and app configuration
+├── pubspec.lock                     # Auto-generated exact dependency versions
+└── README.md                        # Project overview, features, setup instructions
+```
+
+---
 
 ## Architecture 
 > The app follows a layered architecture 
