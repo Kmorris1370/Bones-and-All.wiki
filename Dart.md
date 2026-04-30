@@ -1,9 +1,3 @@
-# Dart & Flutter Coding Guide
-
-This page explains the Dart language concepts and Flutter patterns used throughout the Bones and All frontend. It is intended as a reference for understanding the existing codebase and writing consistent new code.
-
----
-
 ## Dart Basics
 
 ### Strong Typing
