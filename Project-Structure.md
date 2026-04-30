@@ -1,4 +1,14 @@
 ## Structure
+The app is organized into seven folders
+> | Folder | Description |
+> |---------|-------------|
+> | api/ | Contains one file per backend resource. Each file knows how to talk to one part of the REST API, keeping all network logic out of the screens |
+> | models/ | Defines the shape of data returned from the API, converting raw JSON into typed Dart objects the rest of the app can use safely |
+> | providers/ | Manages global state (specifically authentication) so any screen can check login status without making an API call |
+> | screens/ | Contains one file per screen the user navigates to, keeping UI logic self-contained |
+> | services/ | Handles third-party integrations like Firebase and biometric authentication that don't fit neatly into API layer |
+> | utils/ | Holds shared helpers like the debug logger |
+> | widgets/ | Contains reusable UI components used across multiple screens, so they're built once and never duplicated |
 
 ```
 lib/
@@ -50,3 +60,31 @@ lib/
 
 ```
 
+--- 
+
+## Architecture 
+> The app follows a layered architecture 
+> - Each layer has one job and only talks to the layer directly below it
+> - Each layer can change independently without breaking the others
+
+```
+Screen
+  └── Provider (state)
+        └── API class
+              └── ApiClient (HTTP + JWT)
+                    └── Backend REST API
+```
+### **Screen** - the visual layer 
+What the user sees and interacts with. When something happens (a button tap, a form submission) the screen asks the next layer to handle it. The screen doesn't know or care how data is fetched or stored, it just displays what is recieves. 
+
+### **Provider** - the state layer
+Sits between screens and the API for anything that needs to be shared globally across the whole app. In this app the only provider is `AuthProvider` which tracks whether the user is logged in. Any screen can check `auth.isLoggedIn` without making an API call because the Provider already has the answer in memory. 
+
+### **API Class** - the service layer
+Each API class (BlocksApi, LogsApi, QuestionnaireApi etc.) knows how to talk to one specific part of the backend. It takes simple inputs like a block ID and returns clean Dart objects. It doesn't know about HTTP headers, tokens, or low-level network - it just says "get me this data."
+
+### **API Client** - the network layer
+The only place in the entire app that deals with raw HTTP. It reads the stored JWT token, attaches it to every request header automatically, sets timeouts, and returns the raw response. Every API class uses API Client - so JWT injection happens in exactly one place and nowhere else. 
+
+### **Backend REST API** - the server
+Receives the request, validates the JWT, queries PostgreSQL, and returns JSON. Lives entirely outside the Flutter app on Railway's servers.  
