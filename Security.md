@@ -129,6 +129,18 @@ Calling `ProfileApi.deleteAccount()`
 There is no soft delete — account deletion is permanent and immediate.
 
 ---
+
+### `AuthProvider` (`providers/auth_provider.dart`)
+Manages authentication state across the entire app.
+
+| Method | Description |
+|--------|-------------|
+| `checkAuth()` | Reads stored JWT, verifies with backend, sets `isLoggedIn` |
+| `login(email, password)` | Calls login API, stores JWT, sends FCM token |
+| `register(email, password)` | Calls register API, stores JWT, sends FCM token |
+| `logout()` | Clears JWT from secure storage, sets `isLoggedIn = false` |
+
+---
 ### Security Checklist
 
 | Protection | Implementation | Status |
