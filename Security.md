@@ -45,7 +45,8 @@ The token is written on login, read on every API call by `ApiClient`, and delete
 ### Flow 
 ---
 
-<img width="381" height="601" alt="CHJX" src="https://github.com/user-attachments/assets/4f62b108-602c-49c1-b03a-3efdce7fb417" />
+<img width="339" height="606" alt="Bones-Security drawio" src="https://github.com/user-attachments/assets/18eaf9a1-447f-41df-a73c-5d528da55bd0" />
+
 
 ---
 
