@@ -10,8 +10,8 @@ const pool = new Pool({
 ```
 
 ### Schema
+<img width="625" height="896" alt="Bones-Database drawio" src="https://github.com/user-attachments/assets/c914273f-341b-41a4-bd2f-af4e901a19e0" />
 
-<img width="700" height="350" alt="Screenshot 2026-04-30 093600" src="https://github.com/user-attachments/assets/bff911ff-9511-43c0-9c8b-2622bcd25f18" />
 
 
 ### Tables
@@ -101,7 +101,5 @@ notifications(
 )
 ```
 
-### ER Diagram
 
-<img width="600" height="800" alt="Bones-and-All-Database drawio (1)" src="https://github.com/user-attachments/assets/55b4e22f-4aae-47b2-ae5f-c3d05315928a" />
 
