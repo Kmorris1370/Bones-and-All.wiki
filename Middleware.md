@@ -1,7 +1,9 @@
 > Middleware is code that runs **between** an incoming HTTP request and the route handler that processes it. Think of it as a series of checkpoints a request must pass through before it reaches its destination.
 
 ---
-<img width="331" height="521" alt="fjrkwt" src="https://github.com/user-attachments/assets/77795b69-c20f-4b6a-ab60-b05ebecc448f" />
+
+<img width="327" height="552" alt="Bones-Middleware drawio" src="https://github.com/user-attachments/assets/99463b4f-aba1-4b2c-8b47-dc13d6dad1f9" />
+
 
 ---
 
