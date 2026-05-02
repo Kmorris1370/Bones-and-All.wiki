@@ -5,7 +5,8 @@ Push notifications in Bones and All are delivered through **Firebase Cloud Messa
 - **Flutter (frontend)** — registers the device with Firebase and receives notifications
 - **Node.js backend** — stores device tokens and sends notifications on a schedule
 
-<img width="408" height="521" alt="regr" src="https://github.com/user-attachments/assets/85ee137b-d264-4038-9ef0-a17973300282" />
+<img width="440" height="525" alt="Bones-FirebaseFlow drawio" src="https://github.com/user-attachments/assets/1797eee6-3d9f-4697-bf6d-67d4735fc73e" />
+
 
 ---
 
