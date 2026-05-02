@@ -8,7 +8,8 @@
 Bones and All is a full-stack application made up of four major components that each have a specific responsibility:
 
 
-<img width="648" height="772" alt="fj drawio" src="https://github.com/user-attachments/assets/130cab1d-bc82-4108-a2e8-526fcd5ffea8" />
+<img width="631" height="650" alt="Bones-SystemArchitecture drawio" src="https://github.com/user-attachments/assets/41f5c7e0-3130-4a73-a439-21af08954b85" />
+
 
 
 ---
