@@ -1,8 +1,13 @@
+## Tech Stack
+<img width="700" height="400" alt="Screenshot 2026-05-01 192025" src="https://github.com/user-attachments/assets/66911296-155e-4271-b38f-2aed1c8afad1" />
+
+---
+
 ## The Big Picture
 
 Bones and All is a full-stack application made up of four major components that each have a specific responsibility:
 
----
+
 <img width="648" height="772" alt="fj drawio" src="https://github.com/user-attachments/assets/130cab1d-bc82-4108-a2e8-526fcd5ffea8" />
 
 
